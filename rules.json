@@ -1,0 +1,29 @@
+[
+  {
+    "rule_id": "rule_1",
+    "description": "10% off for orders over $100",
+    "conditions": {
+      "min_order_value": 100
+    },
+    "discount_percentage": 10,
+    "priority": 1
+  },
+  {
+    "rule_id": "rule_2",
+    "description": "15% off for premium customers",
+    "conditions": {
+      "customer_type": "premium"
+    },
+    "discount_percentage": 15,
+    "priority": 2
+  },
+  {
+    "rule_id": "rule_3",
+    "description": "$20 off for orders over $200",
+    "conditions": {
+      "min_order_value": 200
+    },
+    "discount_fixed": 20,
+    "priority": 3
+  }
+]
